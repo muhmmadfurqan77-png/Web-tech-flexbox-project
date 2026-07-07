@@ -1,0 +1,49 @@
+body {
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    margin: 8px 0;
+}
+
+.square {
+    width: 20px;
+    height: 20px;
+    border: 2px solid black;
+    margin-right: 10px;
+}
+
+.rules {
+    display: flex;
+    flex-direction: column;
+}
+
+.tags {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+}
